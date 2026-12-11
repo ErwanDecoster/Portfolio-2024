@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import gsap from 'gsap';
-const mounths = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre','décembre']
 
 const route = useRoute()
 const runtimeConfig = useRuntimeConfig()
@@ -94,10 +93,11 @@ let interactiveDesign = ref([
 ])
 
 const skills = ref([ 
-  'Javascript', 'TypeScrypt', 'Nuxt',
-  'VueJs', 'PostgreSQL', 'Supabase', 
-  'TailwindCSS', 'HTML', 'CSS',
-  'SASS', 'PHP', 'SQL',
+  'React', 'TypeScript', 'Nuxt',
+  'VueJs', 'Javascript', 'Playwright',
+  'Supabase', 'PostgreSQL', 'TailwindCSS',
+  'HTML', 'CSS', 'SASS',
+  'PHP', 'SQL', 'Claude Code',
 ])
 
 const socials = ref([
@@ -167,7 +167,7 @@ const socials = ref([
               <svg class="fill-navy-blue" width="143" height="139" viewBox="0 0 143 139" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M71.5 0L78.0855 39.6676L100.582 6.05182L90.1178 44.9124L124.635 23.1609L98.9309 54.495L139.501 48.3688L103.001 66.7586L142.608 77.317L101.624 79.5826L133.421 105L95.0387 90.7497L113.527 126.631L84.3832 98.329L86.3657 138.47L71.5 101.01L56.6343 138.47L58.6168 98.329L29.4734 126.631L47.9613 90.7497L9.57919 105L41.3758 79.5826L0.391685 77.317L39.999 66.7586L3.49946 48.3688L44.0691 54.495L18.3651 23.1609L52.8822 44.9124L42.4183 6.05182L64.9145 39.6676L71.5 0Z" />
               </svg>
-              <ButtonDefault :a="true" href="/documents/CV_dev_fullstack_Erwan_Decoster.pdf" download class="text-navy-blue text-2xl">
+              <ButtonDefault :a="true" href="/documents/CV_dev_front_Decoster_Erwan.pdf" download class="text-navy-blue text-2xl">
                 Télécharger mon CV
               </ButtonDefault>
             </div>
@@ -313,7 +313,7 @@ const socials = ref([
     <div class="__white-bg bg-black dark:bg-white mt-24 text-white dark:text-black __invert-select __invert-scroll-bar relative rounded-t-[40px] sm:rounded-t-[75px]">
       <div class="h-screen flex flex-col justify-around px-2 sm:px-8 max-w-screen-2xl mx-auto">
         <p class="absolute uppercase top-8 left-1/2 -translate-x-1/2 text-center">
-          Disponible dès {{ mounths[(new Date).getMonth()] }} {{ (new Date).getFullYear() }}
+          Disponible dès janvier 2027
         </p>
         <div class="grid justify-center place-items-center gap-1">
           <p class="text-2xl font-medium text-center">Prochaine étape</p>

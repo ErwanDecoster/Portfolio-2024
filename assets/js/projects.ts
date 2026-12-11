@@ -13,16 +13,17 @@ export const projects: project[] = [
         url:  "https://github.com/ErwanDecoster/QuiMene",
       },
     ],
-    shortDesc: "Développement d'une application iOS et Android de suivi de scores pour jeux de société.",
+    shortDesc: "Conception d'une application iOS et Android de suivi de scores pour jeux de société, développée avec Claude.",
     desc: [
       "Qui Mène ? tient la feuille de marque des jeux de société : on saisit les scores de chaque manche, l'application applique les règles du jeu, détecte la fin de partie et raconte ce qui s'est passé avec un podium, des faits marquants et la courbe de la partie. Vingt jeux sont intégrés avec leurs règles (Tarot, Belote, Yams, Skyjo, Mölkky…), ainsi qu'un jeu libre pour tout le reste.",
       "Une partie peut se suivre à plusieurs : un code à six chiffres ou un QR code suffit pour que chacun rejoigne le tableau sur son téléphone, iPhone et Android mélangés, et saisisse les manches. Sur iOS, le classement se met à jour sur l'écran verrouillé et dans la Dynamic Island. L'application fonctionne sans compte et hors ligne : seules les fonctions de partage passent par un serveur, avec des données supprimées automatiquement.",
-      "Il s'agit de deux applications natives, en SwiftUI sur iPhone et iPad, et en Kotlin avec Jetpack Compose sur Android. Le calcul des scores est isolé dans des fonctions pures, et les deux plateformes rejouent la même spécification JSON (règles des jeux et parties de référence), ce qui garantit qu'un score ne peut pas diverger de l'une à l'autre. Le partage en direct repose sur Supabase et le site vitrine est réalisé avec Astro.",
+      "Le code des deux applications a été entièrement écrit par Claude. J'ai conçu le produit et fixé une consigne claire : s'appuyer au maximum sur les composants système et exploiter les fonctions propres à chaque plateforme. Il s'agit de deux applications natives, en SwiftUI sur iPhone et iPad, et en Kotlin avec Jetpack Compose sur Android. Le calcul des scores est isolé dans des fonctions pures, et les deux plateformes rejouent la même spécification JSON (règles des jeux et parties de référence), ce qui garantit qu'un score ne peut pas diverger de l'une à l'autre. Le partage en direct repose sur Supabase et le site vitrine est réalisé avec Astro.",
     ],
     customer: null,
     industry: null,
     collaborators: [],
     technos: [
+      "Claude Code",
       "Swift",
       "SwiftUI",
       "Kotlin",
@@ -64,8 +65,8 @@ export const projects: project[] = [
   {
     title: "Fidee App",
     img: "/images/fidee_mockup_2.jpg",
-    publishDate: new Date('05/01/2026'),
-    lastUpdateDate: new Date('09/23/2026'),
+    publishDate: new Date('06/01/2026'),
+    lastUpdateDate: new Date('12/11/2026'),
     url: "https://www.fidee.app/",
     links: [
       {
@@ -77,11 +78,12 @@ export const projects: project[] = [
         url:  "https://play.google.com/store/apps/details?id=app.fidee.app",
       },
     ],
-    shortDesc: "Développement d'une application mobile de fidélité pour les commerces de proximité.",
+    shortDesc: "Cofondation d'une application de fidélité pour les commerces de proximité, développée avec Claude Code.",
     desc: [
-      "Fidee est une application mobile de fidélité pensée pour les commerces de proximité. Les clients retrouvent toutes leurs cagnottes au même endroit, découvrent les commerces partenaires autour d'eux sur une liste ou une carte, et échangent leurs points contre des récompenses grâce à un QR code.",
+      "Fidee est une application mobile de fidélité pensée pour les commerces de proximité. Les clients retrouvent toutes leurs cagnottes au même endroit, découvrent les commerces partenaires autour d'eux sur une liste ou une carte, et échangent leurs points contre des récompenses grâce à un QR code. Le projet est bien lancé : plusieurs commerces l'utilisent déjà et nous poursuivons la prospection.",
       "Côté commerçant, un espace gérant permet de configurer son programme de fidélité (en points, en visites ou dans une unité personnalisée) et ses paliers de récompenses, et de gérer son équipe, ses clients et l'historique des transactions. Les clients peuvent aussi valider eux-mêmes leur passage en scannant une affiche QR code en boutique, après vérification de leur position. Le commerçant peut enfin programmer des campagnes de notifications, complétées par des notifications automatiques de bienvenue, de relance et de rappel de récompense.",
-      "L'application est développée avec Expo et React Native, et TanStack Query pour la gestion des données. Supabase assure l'authentification (dont la connexion avec Apple et Google), la base de données Postgres et les fonctions Edge qui envoient les notifications push et les emails via Brevo. Le suivi des erreurs est assuré par Sentry et l'analyse d'audience, respectueuse de la vie privée, par Plausible. L'application est traduite en dix langues et disponible sur l'App Store et Google Play.",
+      "Le code est écrit par Claude, avec Claude Code. Mon rôle est de cadrer le produit, de définir l'architecture et les règles, puis de valider chaque évolution. Chaque pull request passe deux fois par une revue de Claude, qui lance plusieurs agents, et Claude tient le changelog et les notes techniques partagés avec mon associé.",
+      "Côté technique, Supabase assure l'authentification (dont la connexion avec Apple et Google), la base de données Postgres et les fonctions Edge qui envoient les notifications push et les emails via Brevo. Le suivi des erreurs est assuré par Sentry et l'analyse d'audience, respectueuse de la vie privée, par Plausible. L'application est traduite en dix langues et disponible sur l'App Store et Google Play.",
     ],
     customer: null,
     industry: null,
@@ -93,8 +95,7 @@ export const projects: project[] = [
       },
     ],
     technos: [
-      "Expo",
-      "React Native",
+      "Claude Code",
       "TanStack Query",
       "Supabase",
       "Postgres",
@@ -155,7 +156,9 @@ export const projects: project[] = [
     shortDesc: "Refonte complète du site vitrine du Domaine de Pipangaille avec Astro.",
     desc: [
       "Nouvelle version du site vitrine du Domaine de Pipangaille, établissement de chambres d'hôtes situé à Andancette, dans la Drôme. Cette V2 est une refonte complète avec Astro, axée sur la performance : le site est généré statiquement, ne charge quasiment aucun JavaScript et obtient d'excellents scores Lighthouse.",
-      "L'analyse d'audience est assurée par Plausible, une alternative à Google Analytics respectueuse de la vie privée et sans cookies.",
+      "Dès la page d'accueil, un calendrier relié aux disponibilités d'Amenitiz grise les dates complètes. Le visiteur arrive ensuite sur le moteur de réservation avec ses dates et le nombre de voyageurs déjà renseignés. Le site est disponible en six langues.",
+      "Le site se maintient en grande partie seul grâce à GitHub Actions : intégration continue (lint, typage, build, validation des traductions), mises à jour des dépendances avec Dependabot, et actualisation automatique des horaires des commerces voisins et des itinéraires vélo, proposées sous forme de pull requests.",
+      "La maquette a été entièrement réalisée sur Figma par Anthony Clemenson. L'analyse d'audience est assurée par Plausible, une alternative à Google Analytics respectueuse de la vie privée et sans cookies.",
     ],
     customer: "Domaine de Pipangaille",
     industry: "Hôtellerie",
@@ -173,7 +176,10 @@ export const projects: project[] = [
     ],
     technos: [
       "Astro",
+      "Vue",
       "Tailwind",
+      "GitHub Actions",
+      "Amenitiz",
       "Plausible",
       "Typescript",
       "HTML",
